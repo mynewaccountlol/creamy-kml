@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
-    <Document id="1005917">
-        <Placemark id="1060011">
+    <Document id="1061129">
+        <Placemark id="1115223">
             <name>01.12.26 Дополнительно 1.
 
 Позиция ВС РФ под огнём ВСУ
@@ -22,11 +22,11 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060010">
+            <Point id="1115222">
                 <coordinates>37.61585,49.72423,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060017">
+        <Placemark id="1115229">
             <name>01.12.26 Дополнительно
 
 Военнослужащий ВС РФ попал под обстрел ВСУ
@@ -47,11 +47,11 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060016">
+            <Point id="1115228">
                 <coordinates>37.71167,48.52342,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060023">
+        <Placemark id="1115235">
             <name>01.12.26 Дополнительно
 
 Обстрел позиции ВС РФ на севере Купянска.
@@ -73,11 +73,11 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060022">
+            <Point id="1115234">
                 <coordinates>37.59545,49.73354,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060029">
+        <Placemark id="1115241">
             <name>01.12.26 Черкассы
 
 Уничтожение инфраструктурных объектов Украины.
@@ -99,11 +99,11 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060028">
+            <Point id="1115240">
                 <coordinates>32.04404,49.48265,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060035">
+        <Placemark id="1115247">
             <name>01.12.26 Степногорск - Приморское
 
 Позиционные боевые действия в районе Каменского.
@@ -126,11 +126,11 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060034">
+            <Point id="1115246">
                 <coordinates>35.28522,47.61787,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060041">
+        <Placemark id="1115253">
             <name>01.12.26 Купянск - Поле Чудес
 
 Позиционные боевые действия в Купянске.
@@ -154,16 +154,16 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060040">
-                <Point id="1060042">
+            <MultiGeometry id="1115252">
+                <Point id="1115254">
                     <coordinates>37.58947,49.71084,0.0</coordinates>
                 </Point>
-                <Point id="1060044">
+                <Point id="1115256">
                     <coordinates>37.58763,49.71108,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060051">
+        <Placemark id="1115263">
             <name>01.12.26 Межевая - Новопавловка
 
 Активные боевые действия в Днепропетровской зоне безопасности.
@@ -186,11 +186,11 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060050">
+            <Point id="1115262">
                 <coordinates>36.81267,48.08302,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060057">
+        <Placemark id="1115269">
             <name>01.12.26 Константиновка - Червоный
 
 Инфильтрационная активность ВСУ в Константиновке.
@@ -214,16 +214,16 @@
                     <value>2026.12.01</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060056">
-                <Point id="1060058">
+            <MultiGeometry id="1115268">
+                <Point id="1115270">
                     <coordinates>37.68565,48.54983,0.0</coordinates>
                 </Point>
-                <Point id="1060060">
+                <Point id="1115272">
                     <coordinates>37.69870,48.54375,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060067">
+        <Placemark id="1115279">
             <name>02.12.26 Павлоград - Першотравенск
 
 Боевые действия в глубине обороны ВСУ.
@@ -245,11 +245,11 @@
                     <value>2026.12.02</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060066">
+            <Point id="1115278">
                 <coordinates>36.42124,48.36450,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060073">
+        <Placemark id="1115285">
             <name>02.12.26 Сумы - Великая Рыбица
 
 Последствия боевых действий в Сумской зоне безопасности.
@@ -272,11 +272,11 @@
                     <value>2026.12.02</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060072">
+            <Point id="1115284">
                 <coordinates>35.17846,51.00980,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060079">
+        <Placemark id="1115291">
             <name>02.12.26 Констатиновка - Новосёловка
 
 Позиционные боевые действия в Константиновке.
@@ -299,11 +299,11 @@
                     <value>2026.12.02</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060078">
+            <Point id="1115290">
                 <coordinates>37.64612,48.53964,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060085">
+        <Placemark id="1115297">
             <name>02.12.26 Купянск - Московка
 
 Позиционные боевые действия в районе Купянска.
@@ -327,16 +327,16 @@
                     <value>2026.12.02</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060084">
-                <Point id="1060086">
+            <MultiGeometry id="1115296">
+                <Point id="1115298">
                     <coordinates>37.59318,49.73793,0.0</coordinates>
                 </Point>
-                <Point id="1060088">
+                <Point id="1115300">
                     <coordinates>37.57062,49.73533,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060095">
+        <Placemark id="1115307">
             <name>02.12.26 Константиновка - Алексеево-Дружковка
 
 Позиционные боевые действия в районе Славянска.
@@ -360,16 +360,16 @@
                     <value>2026.12.02</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060094">
-                <Point id="1060096">
+            <MultiGeometry id="1115306">
+                <Point id="1115308">
                     <coordinates>37.66791,48.56026,0.0</coordinates>
                 </Point>
-                <Point id="1060098">
+                <Point id="1115310">
                     <coordinates>37.64485,48.57470,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060105">
+        <Placemark id="1115317">
             <name>02.12.26 Доброполье - Святогоровка
 
 Позиционные боевые действия в районе Красноармейска.
@@ -392,11 +392,11 @@
                     <value>2026.12.02</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060104">
+            <Point id="1115316">
                 <coordinates>37.04800,48.48988,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060111">
+        <Placemark id="1115323">
             <name>02.12.26 Великая Новосёлка - Воскресенка
 
 Активные боевые действия в районе Великой Новосёлки.
@@ -419,11 +419,11 @@
                     <value>2026.12.02</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060110">
+            <Point id="1115322">
                 <coordinates>36.64403,47.95378,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060117">
+        <Placemark id="1115329">
             <name>03.12.26 Красный Лиман - Новомихайловка
 
 Активные боевые действия в районе Красного Лимана.
@@ -445,11 +445,11 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060116">
+            <Point id="1115328">
                 <coordinates>37.87469,49.20132,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060123">
+        <Placemark id="1115335">
             <name>03.12.26 Доброполье
 
 Позиционные боевые действия в районе Красноармейска.
@@ -472,11 +472,11 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060122">
+            <Point id="1115334">
                 <coordinates>37.07466,48.47567,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060129">
+        <Placemark id="1115341">
             <name>03.12.26 Купянск - Центральная площадь
 
 Позиционные боевые действия в Купянске.
@@ -499,11 +499,11 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060128">
+            <Point id="1115340">
                 <coordinates>37.61726,49.70961,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060135">
+        <Placemark id="1115347">
             <name>03.12.26 Купянск - Поле Чудес
 
 Позиционные боевые действия в Купянске.
@@ -525,11 +525,11 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060134">
+            <Point id="1115346">
                 <coordinates>37.59883,49.71000,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060141">
+        <Placemark id="1115353">
             <name>03.12.26 Константиновка - Исторический центре - Сантуриновка
 
 Позиционные боевые действия в Константиновке.
@@ -553,16 +553,16 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060140">
-                <Point id="1060142">
+            <MultiGeometry id="1115352">
+                <Point id="1115354">
                     <coordinates>37.68213,48.54354,0.0</coordinates>
                 </Point>
-                <Point id="1060144">
+                <Point id="1115356">
                     <coordinates>37.75083,48.51642,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060151">
+        <Placemark id="1115363">
             <name>03.12.26 Доброполье - Новый Донбасс
 
 Позиционные боевые действия в районе Красноамейска.
@@ -585,11 +585,11 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060150">
+            <Point id="1115362">
                 <coordinates>37.17406,48.46856,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060157">
+        <Placemark id="1115369">
             <name>03.12.26 Покровское - Андреевка
 
 Позиционные боевые действия в Днепропетровской зоне безопасности.
@@ -612,11 +612,11 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060156">
+            <Point id="1115368">
                 <coordinates>36.19424,47.88737,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060163">
+        <Placemark id="1115375">
             <name>03.12.26 Краснополье - Миропольское
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -639,11 +639,11 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060162">
+            <Point id="1115374">
                 <coordinates>35.27861,50.95383,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060169">
+        <Placemark id="1115381">
             <name>03.12.26 Волчанск - Вильча
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -667,16 +667,16 @@
                     <value>2026.12.03</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060168">
-                <Point id="1060170">
+            <MultiGeometry id="1115380">
+                <Point id="1115382">
                     <coordinates>36.93397,50.24572,0.0</coordinates>
                 </Point>
-                <Point id="1060172">
+                <Point id="1115384">
                     <coordinates>36.94598,50.24117,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060179">
+        <Placemark id="1115391">
             <name>04.12.26 Покровское - Нечаевка
 
 Позиционные боевые действия в Днепропетровской зоне безопасности.
@@ -699,11 +699,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060178">
+            <Point id="1115390">
                 <coordinates>36.20529,47.85563,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060185">
+        <Placemark id="1115397">
             <name>04.12.26 Великая Новосёлка - Комар - Фёдоровка
 
 Последствия боевых действий в районе Великой Новосёлки.
@@ -727,19 +727,19 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060184">
-                <Point id="1060186">
+            <MultiGeometry id="1115396">
+                <Point id="1115398">
                     <coordinates>36.74602,47.97735,0.0</coordinates>
                 </Point>
-                <Point id="1060188">
+                <Point id="1115400">
                     <coordinates>36.74294,47.98807,0.0</coordinates>
                 </Point>
-                <Point id="1060190">
+                <Point id="1115402">
                     <coordinates>36.75682,47.95614,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060197">
+        <Placemark id="1115409">
             <name>04.12.26 Глухов - Сопычь
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -762,11 +762,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060196">
+            <Point id="1115408">
                 <coordinates>34.32175,51.83254,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060203">
+        <Placemark id="1115415">
             <name>04.12.26 Купянск - Ковалёвка
 
 Позиционные боевые действия в районе Купянска.
@@ -788,11 +788,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060202">
+            <Point id="1115414">
                 <coordinates>37.50417,49.73189,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060209">
+        <Placemark id="1115421">
             <name>04.12.26 Великая Новосёлка - Вольное поле - Шевченко
 
 Инфильтрационная активность ВСУ в районе Великой Новосёлки.
@@ -817,16 +817,16 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060208">
-                <Point id="1060210">
+            <MultiGeometry id="1115420">
+                <Point id="1115422">
                     <coordinates>36.68868,47.90163,0.0</coordinates>
                 </Point>
-                <Point id="1060212">
+                <Point id="1115424">
                     <coordinates>36.68447,47.87306,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060219">
+        <Placemark id="1115431">
             <name>04.12.26 Славянск - Рай-Александровка
 
 Позиционные боевые действия в районе Славянска.
@@ -851,16 +851,16 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060218">
-                <Point id="1060220">
+            <MultiGeometry id="1115430">
+                <Point id="1115432">
                     <coordinates>37.84269,48.80927,0.0</coordinates>
                 </Point>
-                <Point id="1060222">
+                <Point id="1115434">
                     <coordinates>37.83746,48.79559,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060229">
+        <Placemark id="1115441">
             <name>04.12.26 Константиновка - Исторический центр
 
 Позиционные боевые действия в Константиновке.
@@ -883,11 +883,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060228">
+            <Point id="1115440">
                 <coordinates>37.69287,48.53805,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060235">
+        <Placemark id="1115447">
             <name>04.12.26 Доброполье - Юрьевка
 
 Инфильтрационная активность ВС РФ в районе Красноармейска.
@@ -910,16 +910,16 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060234">
-                <Point id="1060236">
+            <MultiGeometry id="1115446">
+                <Point id="1115448">
                     <coordinates>36.90076,48.38573,0.0</coordinates>
                 </Point>
-                <Point id="1060238">
+                <Point id="1115450">
                     <coordinates>36.88500,48.38995,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060245">
+        <Placemark id="1115457">
             <name>04.12.26 Славянск - Пискуновка
 
 Позиционные боевые действия в районе Славянска.
@@ -942,11 +942,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060244">
+            <Point id="1115456">
                 <coordinates>37.83375,48.88096,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060251">
+        <Placemark id="1115463">
             <name>04.12.26 Краматорск - Фёдоровка
 
 Активные боевые действия в районе Славянска.
@@ -969,11 +969,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060250">
+            <Point id="1115462">
                 <coordinates>37.74106,48.65648,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060257">
+        <Placemark id="1115469">
             <name>04.12.26 Покровское - Лесное
 
 Контрбатарейная борьба в Днепропетровской зоне безопасности.
@@ -995,11 +995,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060256">
+            <Point id="1115468">
                 <coordinates>36.53119,47.97707,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060263">
+        <Placemark id="1115475">
             <name>04.12.26 Великая Новосёлка - Камышеваха
 
 Позиционные боевые действия в районе Великой Новосёлки.
@@ -1022,11 +1022,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060262">
+            <Point id="1115474">
                 <coordinates>36.59089,47.89042,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060269">
+        <Placemark id="1115481">
             <name>04.12.26 Золочев - Казачья Лопань
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -1049,11 +1049,11 @@
                     <value>2026.12.04</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060268">
+            <Point id="1115480">
                 <coordinates>36.20447,50.33462,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060275">
+        <Placemark id="1115487">
             <name>05.12.26 Дополнительно
 
 Механизированная атака ВС РФ
@@ -1074,11 +1074,11 @@
                     <value>2026.12.05</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060274">
+            <Point id="1115486">
                 <coordinates>36.77161,47.92119,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060281">
+        <Placemark id="1115493">
             <name>05.12.26 Золочев - Казачья Лопань
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -1101,11 +1101,11 @@
                     <value>2026.12.05</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060280">
+            <Point id="1115492">
                 <coordinates>36.19740,50.34256,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060287">
+        <Placemark id="1115499">
             <name>05.12.26 Степногорск
 
 Позиционные боевые действия в районе Каменского.
@@ -1127,11 +1127,11 @@
                     <value>2026.12.05</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060286">
+            <Point id="1115498">
                 <coordinates>35.37025,47.59175,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060293">
+        <Placemark id="1115505">
             <name>05.12.26 Кременная
 
 Активные боевые действия в районе Кременной.
@@ -1154,11 +1154,11 @@
                     <value>2026.12.05</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060292">
+            <Point id="1115504">
                 <coordinates>38.23743,49.05359,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060299">
+        <Placemark id="1115511">
             <name>05.12.26 Купянск - Грушевка
 
 Активные боевые действия в районе Купянска.
@@ -1181,11 +1181,11 @@
                     <value>2026.12.05</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060298">
+            <Point id="1115510">
                 <coordinates>37.47277,49.67697,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060305">
+        <Placemark id="1115517">
             <name>06.12.26 Славянск - Малиновка
 
 Позиционные боевые действия в районе Славянска.
@@ -1208,11 +1208,11 @@
                     <value>2026.12.06</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060304">
+            <Point id="1115516">
                 <coordinates>37.74585,48.74268,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060311">
+        <Placemark id="1115523">
             <name>06.12.26 Великая Новосёлка - Покровское - Весёлое - Новохатское - Першотравневое(Злагода)
 
 Заявлено как присутствие военнослужащих ВС РФ в населённых пунктах Весёлое, Новохатское, Першотравневое(Злагода)
@@ -1235,19 +1235,19 @@
                     <value>2026.12.06</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060310">
-                <Point id="1060312">
+            <MultiGeometry id="1115522">
+                <Point id="1115524">
                     <coordinates>36.76934,47.92769,0.0</coordinates>
                 </Point>
-                <Point id="1060314">
+                <Point id="1115526">
                     <coordinates>36.68073,48.06456,0.0</coordinates>
                 </Point>
-                <Point id="1060316">
+                <Point id="1115528">
                     <coordinates>36.32454,47.82920,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060323">
+        <Placemark id="1115535">
             <name>06.12.26 Волчанск - Старый Салтов
 
 Контрбатарейная борьба в Харьковской зоне безопасности.
@@ -1269,11 +1269,11 @@
                     <value>2026.12.06</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060322">
+            <Point id="1115534">
                 <coordinates>36.74323,50.08495,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060329">
+        <Placemark id="1115541">
             <name>06.12.26 Каменское - Малые Щербаки
 
 Позиционные боевые действия в районе Каменского.
@@ -1296,11 +1296,11 @@
                     <value>2026.12.06</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060328">
+            <Point id="1115540">
                 <coordinates>35.55920,47.56175,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060335">
+        <Placemark id="1115547">
             <name>07.12.26 Великая Новосёлка - Толстой
 
 Заявлено как военнослужащий ВС РФ в населённом пункте Толстой. Предположительно январь 2026.
@@ -1321,11 +1321,11 @@
                     <value>2026.12.07</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060334">
+            <Point id="1115546">
                 <coordinates>36.67816,48.03928,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060341">
+        <Placemark id="1115553">
             <name>07.12.26 Доброполье - Вольное
 
 Позиционные боевые действия в районе Красноармейска.
@@ -1348,11 +1348,11 @@
                     <value>2026.12.07</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060340">
+            <Point id="1115552">
                 <coordinates>37.24650,48.48100,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060347">
+        <Placemark id="1115559">
             <name>07.12.26 Великий Бурлук - Приколотное
 
 Активные боевые действия в Харьковской зоне безопасности.
@@ -1374,11 +1374,11 @@
                     <value>2026.12.07</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060346">
+            <Point id="1115558">
                 <coordinates>37.35578,50.15371,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060353">
+        <Placemark id="1115565">
             <name>07.12.26 Константиновка - Ижевка
 
 Позиционные боевые действия в районе Славянска.
@@ -1400,11 +1400,11 @@
                     <value>2026.12.07</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060352">
+            <Point id="1115564">
                 <coordinates>37.66754,48.59807,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060359">
+        <Placemark id="1115571">
             <name>07.12.26 Дополнительно
 
 Позиции ВС РФ в Стенках и Клиновом под огнём ВСУ.
@@ -1427,16 +1427,16 @@
                     <value>2026.12.07</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060358">
-                <Point id="1060360">
+            <MultiGeometry id="1115570">
+                <Point id="1115572">
                     <coordinates>37.67491,48.61331,0.0</coordinates>
                 </Point>
-                <Point id="1060362">
+                <Point id="1115574">
                     <coordinates>37.74229,48.57475,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060369">
+        <Placemark id="1115581">
             <name>07.12.26 Краснополье
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -1459,11 +1459,11 @@
                     <value>2026.12.07</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060368">
+            <Point id="1115580">
                 <coordinates>35.32834,50.76139,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060375">
+        <Placemark id="1115587">
             <name>08.12.26 Дополнительно
 
 Кадры сомнительного происхождения с заявкой на контроль ВС РФ
@@ -1486,19 +1486,19 @@
                     <value>2026.12.08</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060374">
-                <Point id="1060376">
+            <MultiGeometry id="1115586">
+                <Point id="1115588">
                     <coordinates>36.43373,47.81399,0.0</coordinates>
                 </Point>
-                <Point id="1060378">
+                <Point id="1115590">
                     <coordinates>36.57126,47.86667,0.0</coordinates>
                 </Point>
-                <Point id="1060380">
+                <Point id="1115592">
                     <coordinates>36.52902,47.85047,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060387">
+        <Placemark id="1115599">
             <name>08.12.26 Дополнительно
 
 Кадры сомнительного происхождения с заявкой на контроль ВС РФ
@@ -1522,22 +1522,22 @@
                     <value>2026.12.08</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060386">
-                <Point id="1060388">
+            <MultiGeometry id="1115598">
+                <Point id="1115600">
                     <coordinates>36.50981,47.84088,0.0</coordinates>
                 </Point>
-                <Point id="1060390">
+                <Point id="1115602">
                     <coordinates>36.59379,47.88658,0.0</coordinates>
                 </Point>
-                <Point id="1060392">
+                <Point id="1115604">
                     <coordinates>36.40878,47.78845,0.0</coordinates>
                 </Point>
-                <Point id="1060394">
+                <Point id="1115606">
                     <coordinates>36.32599,47.78950,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060401">
+        <Placemark id="1115613">
             <name>08.12.26 Константиновка - Исторический центр
 
 Позиционные боевые действия в Константиновке.
@@ -1561,16 +1561,16 @@
                     <value>2026.12.08</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060400">
-                <Point id="1060402">
+            <MultiGeometry id="1115612">
+                <Point id="1115614">
                     <coordinates>37.69696,48.53999,0.0</coordinates>
                 </Point>
-                <Point id="1060404">
+                <Point id="1115616">
                     <coordinates>37.68245,48.54325,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060411">
+        <Placemark id="1115623">
             <name>08.12.26 Доброполье
 
 Позиционные боевые действия в районе Красноармейска.
@@ -1593,11 +1593,11 @@
                     <value>2026.12.08</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060410">
+            <Point id="1115622">
                 <coordinates>37.07182,48.44590,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060417">
+        <Placemark id="1115629">
             <name>08.12.26 Сумы - Юнаковка
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -1620,11 +1620,11 @@
                     <value>2026.12.08</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060416">
+            <Point id="1115628">
                 <coordinates>35.04198,51.11525,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060423">
+        <Placemark id="1115635">
             <name>08.12.26 Волчанск - Хрипуны
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -1647,11 +1647,11 @@
                     <value>2026.12.08</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060422">
+            <Point id="1115634">
                 <coordinates>37.33071,50.31601,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060429">
+        <Placemark id="1115641">
             <name>09.12.26 Дополнительно
 
 Мотоатака ВС РФ при выдвижении из Кировска. Подбитая техника.
@@ -1672,11 +1672,11 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060428">
+            <Point id="1115640">
                 <coordinates>37.91980,49.00382,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060435">
+        <Placemark id="1115647">
             <name>09.12.26 Дополнительно
 
 Видеокадры трудопонимаемого содержания с заявкой на контроль позиций ВС РФ.
@@ -1699,19 +1699,19 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060434">
-                <Point id="1060436">
+            <MultiGeometry id="1115646">
+                <Point id="1115648">
                     <coordinates>35.80600,47.55492,0.0</coordinates>
                 </Point>
-                <Point id="1060438">
+                <Point id="1115650">
                     <coordinates>35.79049,47.56825,0.0</coordinates>
                 </Point>
-                <Point id="1060440">
+                <Point id="1115652">
                     <coordinates>35.79051,47.56849,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060447">
+        <Placemark id="1115659">
             <name>09.12.26 Дополнительно
 
 Атака ВС РФ группой легких мотострелков в направлении Доброполья.
@@ -1732,11 +1732,11 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060446">
+            <Point id="1115658">
                 <coordinates>37.08671,48.40500,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060453">
+        <Placemark id="1115665">
             <name>09.12.26 Купянск - Ковшаровка
 
 Позиционные боевые действия в районе Купянска.
@@ -1760,16 +1760,16 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060452">
-                <Point id="1060454">
+            <MultiGeometry id="1115664">
+                <Point id="1115666">
                     <coordinates>37.63972,49.68803,0.0</coordinates>
                 </Point>
-                <Point id="1060456">
+                <Point id="1115668">
                     <coordinates>37.68289,49.63145,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060463">
+        <Placemark id="1115675">
             <name>09.12.26 Константиновка - Николаевский
 
 Позиционные боевые действия в Константиновке.
@@ -1793,16 +1793,16 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060462">
-                <Point id="1060464">
+            <MultiGeometry id="1115674">
+                <Point id="1115676">
                     <coordinates>37.68039,48.51725,0.0</coordinates>
                 </Point>
-                <Point id="1060466">
+                <Point id="1115678">
                     <coordinates>37.67297,48.52137,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060473">
+        <Placemark id="1115685">
             <name>09.12.26 Покровское - Берёзовое
 
 Позиционные боевые действия в Днепропетровской зоне безопасности.
@@ -1827,16 +1827,16 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060472">
-                <Point id="1060474">
+            <MultiGeometry id="1115684">
+                <Point id="1115686">
                     <coordinates>36.47431,47.87846,0.0</coordinates>
                 </Point>
-                <Point id="1060476">
+                <Point id="1115688">
                     <coordinates>36.48518,47.80423,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060483">
+        <Placemark id="1115695">
             <name>09.12.26 Константиновка - Исторический центр
 
 Позиционные боевые действия в Константиновке.
@@ -1859,11 +1859,11 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060482">
+            <Point id="1115694">
                 <coordinates>37.69831,48.54341,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060489">
+        <Placemark id="1115701">
             <name>09.12.26 Доброполье
 
 Инфильтрационная активность ВСУ в районе Красноармейска.
@@ -1886,11 +1886,11 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060488">
+            <Point id="1115700">
                 <coordinates>37.12119,48.47930,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060495">
+        <Placemark id="1115707">
             <name>09.12.26 Покровское - Подгавриловка
 
 Активные боевые действия в Днепропетровской зоне безопасности.
@@ -1912,11 +1912,11 @@
                     <value>2026.12.09</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060494">
+            <Point id="1115706">
                 <coordinates>36.54060,48.03652,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060501">
+        <Placemark id="1115713">
             <name>10.12.26 Запорожье - Новоалександровка
 
 Контрбататрейная борьба в районе Каменского.
@@ -1939,11 +1939,11 @@
                     <value>2026.12.10</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060500">
+            <Point id="1115712">
                 <coordinates>35.36986,47.74319,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060511">
+        <Placemark id="1115723">
             <name>10.12.26 Красный Лиман - Новомихайловка - Невское - Новосадовое - Терны - Колодези - Ямполовка - Ставки
 
 Заявлено как действия военнослужащих ВС РФ в населённых пунктах Новомихайловка, Невское, Новосадовое, Терны, Колодези, Ямполовка, Ставки.
@@ -1970,31 +1970,31 @@
                     <value>2026.12.10</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060510">
-                <Point id="1060512">
+            <MultiGeometry id="1115722">
+                <Point id="1115724">
                     <coordinates>37.87274,49.20185,0.0</coordinates>
                 </Point>
-                <Point id="1060514">
+                <Point id="1115726">
                     <coordinates>37.97944,49.17317,0.0</coordinates>
                 </Point>
-                <Point id="1060516">
+                <Point id="1115728">
                     <coordinates>37.97125,49.12942,0.0</coordinates>
                 </Point>
-                <Point id="1060518">
+                <Point id="1115730">
                     <coordinates>37.95858,49.09537,0.0</coordinates>
                 </Point>
-                <Point id="1060520">
+                <Point id="1115732">
                     <coordinates>37.87896,49.08519,0.0</coordinates>
                 </Point>
-                <Point id="1060522">
+                <Point id="1115734">
                     <coordinates>37.95505,49.07477,0.0</coordinates>
                 </Point>
-                <Point id="1060524">
+                <Point id="1115736">
                     <coordinates>37.83541,49.04753,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060531">
+        <Placemark id="1115743">
             <name>10.12.26 Покровское - Зелёная Долина
 
 Заявлено как военнослужащий ВС РФ в Зелёной Долине. Видеоряд с артефактами.
@@ -2015,11 +2015,11 @@
                     <value>2026.12.10</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060530">
+            <Point id="1115742">
                 <coordinates>36.10164,47.94651,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060537">
+        <Placemark id="1115749">
             <name>10.12.26 Глухов - Сопычь
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -2042,11 +2042,11 @@
                     <value>2026.12.10</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060536">
+            <Point id="1115748">
                 <coordinates>34.39840,51.80976,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060543">
+        <Placemark id="1115755">
             <name>10.12.26 Краматорск - Дружковка
 
 Контрбатарейная борьба в районе Славянска.
@@ -2068,11 +2068,11 @@
                     <value>2026.12.10</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060542">
+            <Point id="1115754">
                 <coordinates>37.51021,48.61925,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060549">
+        <Placemark id="1115761">
             <name>10.12.26 Орехов
 
 Позиционные боевые действия в Орехове.
@@ -2096,16 +2096,16 @@
                     <value>2026.12.10</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060548">
-                <Point id="1060550">
+            <MultiGeometry id="1115760">
+                <Point id="1115762">
                     <coordinates>35.79155,47.56621,0.0</coordinates>
                 </Point>
-                <Point id="1060552">
+                <Point id="1115764">
                     <coordinates>35.80504,47.55538,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060559">
+        <Placemark id="1115771">
             <name>11.12.26 Дополнительно 1.
 
 Военнослужащие ВС РФ попали под обстрел ВСУ
@@ -2126,11 +2126,11 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060558">
+            <Point id="1115770">
                 <coordinates>35.04976,51.12450,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060565">
+        <Placemark id="1115777">
             <name>11.12.26 Киев - Старый Киев
 
 Боевые действия в глубине обороны ВСУ.
@@ -2154,11 +2154,11 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060564">
+            <Point id="1115776">
                 <coordinates>30.51257,50.45538,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060571">
+        <Placemark id="1115783">
             <name>11.12.26 Запорожье - Хортицкий район
 
 Уничтожение инфраструктурных объектов Украины.
@@ -2180,11 +2180,11 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060570">
+            <Point id="1115782">
                 <coordinates>35.07703,47.81915,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060577">
+        <Placemark id="1115789">
             <name>11.12.26 Херсон - Днепровский район
 
 Уничтожение инфраструктурных объектов Украины.
@@ -2206,11 +2206,11 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060576">
+            <Point id="1115788">
                 <coordinates>32.65030,46.67451,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060583">
+        <Placemark id="1115795">
             <name>11.12.26 Запорожье - Соцгород
 
 Уничтожение инфраструктурных объектов Украины.
@@ -2232,11 +2232,11 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060582">
+            <Point id="1115794">
                 <coordinates>35.08907,47.86293,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060589">
+        <Placemark id="1115801">
             <name>11.12.26 Орехов
 
 Активные боевые действия в Орехове.
@@ -2259,16 +2259,16 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060588">
-                <Point id="1060590">
+            <MultiGeometry id="1115800">
+                <Point id="1115802">
                     <coordinates>35.78770,47.57168,0.0</coordinates>
                 </Point>
-                <Point id="1060592">
+                <Point id="1115804">
                     <coordinates>35.77551,47.56880,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060599">
+        <Placemark id="1115811">
             <name>11.12.26 Орехов - Белогорье
 
 Позиционные боевые действия в районе Орехова.
@@ -2291,11 +2291,11 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060598">
+            <Point id="1115810">
                 <coordinates>35.97276,47.52923,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060605">
+        <Placemark id="1115817">
             <name>11.12.26 Орехов
 
 Активные боевые действия в Орехове.
@@ -2317,11 +2317,11 @@
                     <value>2026.12.11</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060604">
+            <Point id="1115816">
                 <coordinates>35.77155,47.56617,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060611">
+        <Placemark id="1115823">
             <name>12.12.26 Константиновка - Гора
 
 Позиционные боевые действия в Константиновке.
@@ -2344,11 +2344,11 @@
                     <value>2026.12.12</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060610">
+            <Point id="1115822">
                 <coordinates>37.73324,48.53392,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060617">
+        <Placemark id="1115829">
             <name>12.12.26 Глухов - Белая Берёза
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -2371,11 +2371,11 @@
                     <value>2026.12.12</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060616">
+            <Point id="1115828">
                 <coordinates>34.34584,51.73332,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060623">
+        <Placemark id="1115835">
             <name>12.12.26 Красноармейск - Мирное
 
 Активные боевые действия в районе Красноармейска.
@@ -2398,11 +2398,11 @@
                     <value>2026.12.12</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060622">
+            <Point id="1115834">
                 <coordinates>36.99300,48.34888,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060629">
+        <Placemark id="1115841">
             <name>12.12.26 Краматорск - Дружковка
 
 Контрбатарейная борьба в районе Славянска.
@@ -2424,11 +2424,11 @@
                     <value>2026.12.12</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060628">
+            <Point id="1115840">
                 <coordinates>37.49543,48.62687,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060635">
+        <Placemark id="1115847">
             <name>13.12.26 Красный Лиман - Катериновка - Редкодуб.
 
 Заявлено как военнослужащие ВС РФ с флагами России у населённых пунктов Катериновка и Редкодуб.
@@ -2450,16 +2450,16 @@
                     <value>2026.12.13</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060634">
-                <Point id="1060636">
+            <MultiGeometry id="1115846">
+                <Point id="1115848">
                     <coordinates>37.86175,49.18254,0.0</coordinates>
                 </Point>
-                <Point id="1060638">
+                <Point id="1115850">
                     <coordinates>37.77908,49.19013,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060645">
+        <Placemark id="1115857">
             <name>13.12.26 Славянск - Малиновка
 
 Позиционные боевые действия в районе Славянска.
@@ -2482,11 +2482,11 @@
                     <value>2026.12.13</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060644">
+            <Point id="1115856">
                 <coordinates>37.77806,48.73688,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060651">
+        <Placemark id="1115863">
             <name>13.12.26 Доброполье - Розы Люксембург(Новое Шахово)
 
 Позиционные боевые действия в районе Красноармейска.
@@ -2509,11 +2509,11 @@
                     <value>2026.12.13</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060650">
+            <Point id="1115862">
                 <coordinates>37.26764,48.46946,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060657">
+        <Placemark id="1115869">
             <name>14.12.26 Дополнительно 1
 
 Заявлено как военнослужащий ВС РФ в Глушковке
@@ -2534,11 +2534,11 @@
                     <value>2026.12.14</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060656">
+            <Point id="1115868">
                 <coordinates>37.71700,49.57887,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060663">
+        <Placemark id="1115875">
             <name>14.12.26 Дополнительно
 
 Механизированная атака ВС РФ. Десантная техника ВС РФ под огнём ВСУ.
@@ -2560,16 +2560,16 @@
                     <value>2026.12.14</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060662">
-                <Point id="1060664">
+            <MultiGeometry id="1115874">
+                <Point id="1115876">
                     <coordinates>37.01914,48.36104,0.0</coordinates>
                 </Point>
-                <Point id="1060666">
+                <Point id="1115878">
                     <coordinates>37.05486,48.39650,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060673">
+        <Placemark id="1115885">
             <name>14.12.26 Сумы - Хотень.
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -2592,11 +2592,11 @@
                     <value>2026.12.14</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060672">
+            <Point id="1115884">
                 <coordinates>34.77150,51.08485,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060679">
+        <Placemark id="1115891">
             <name>14.12.26 Покровское - Новогеоргиевка
 
 Позиционные боевые действия в Днепропетровской зоне безопасности.
@@ -2619,11 +2619,11 @@
                     <value>2026.12.14</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060678">
+            <Point id="1115890">
                 <coordinates>36.56972,47.86924,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060685">
+        <Placemark id="1115897">
             <name>14.12.26 Славянск - Николаевка
 
 Позиционные боевые действия в районе Славянска.
@@ -2646,11 +2646,11 @@
                     <value>2026.12.14</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060684">
+            <Point id="1115896">
                 <coordinates>37.83163,48.83734,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060691">
+        <Placemark id="1115903">
             <name>14.12.26 Запорожье - Хортицкий район
 
 Боевые действия в глубине обороны ВСУ.
@@ -2673,11 +2673,11 @@
                     <value>2026.12.14</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060690">
+            <Point id="1115902">
                 <coordinates>35.06432,47.81508,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060697">
+        <Placemark id="1115909">
             <name>15.12.26 Дополнительно
 
 Механизированная атака ВС РФ
@@ -2698,11 +2698,11 @@
                     <value>2026.12.15</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060696">
+            <Point id="1115908">
                 <coordinates>37.85390,48.60863,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060703">
+        <Placemark id="1115915">
             <name>15.12.26 Дополнительно 2
 
 Механизированная атака ВС РФ около Журавки
@@ -2723,11 +2723,11 @@
                     <value>2026.12.15</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060702">
+            <Point id="1115914">
                 <coordinates>34.98504,51.21734,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060709">
+        <Placemark id="1115921">
             <name>15.12.26 Глухов - Потаповка
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -2750,11 +2750,11 @@
                     <value>2026.12.15</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060708">
+            <Point id="1115920">
                 <coordinates>34.38898,51.82079,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060715">
+        <Placemark id="1115927">
             <name>15.12.26 Сумы - Новая Сечь
 
 Инфильтрационная активность ВС РФ в Сумской зоне безопасности.
@@ -2777,11 +2777,11 @@
                     <value>2026.12.15</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060714">
+            <Point id="1115926">
                 <coordinates>34.91733,51.08315,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060721">
+        <Placemark id="1115933">
             <name>15.12.26 Межевая - Дачное
 
 Активные боевые действия в Днепропетровской зоне безопасности.
@@ -2804,11 +2804,11 @@
                     <value>2026.12.15</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060720">
+            <Point id="1115932">
                 <coordinates>36.83999,48.07854,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060727">
+        <Placemark id="1115939">
             <name>16.12.26 Волчанск - Хрипуны
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -2831,11 +2831,11 @@
                     <value>2026.12.16</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060726">
+            <Point id="1115938">
                 <coordinates>37.31677,50.31146,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060733">
+        <Placemark id="1115945">
             <name>16.12.26 Запорожье - Вознесенский район
 
 Уничтожение инфраструктурных объектов Украины.
@@ -2857,11 +2857,11 @@
                     <value>2026.12.16</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060732">
+            <Point id="1115944">
                 <coordinates>35.08972,47.84343,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060739">
+        <Placemark id="1115951">
             <name>16.12.26 Дополнительно
 
 Удар со стороны ВС РФ по насыпной переправе через Новый Днепр.
@@ -2882,11 +2882,11 @@
                     <value>2026.12.16</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060738">
+            <Point id="1115950">
                 <coordinates>35.08652,47.84339,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060745">
+        <Placemark id="1115957">
             <name>16.12.26 Константиновка - Николайполье
 
 Позиционные боевые действия в районе Горловки.
@@ -2909,11 +2909,11 @@
                     <value>2026.12.16</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060744">
+            <Point id="1115956">
                 <coordinates>37.59481,48.52664,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060751">
+        <Placemark id="1115963">
             <name>16.12.26 Купянск - Колесниковка
 
 Позиционные боевые действия в районе Купянска.
@@ -2935,11 +2935,11 @@
                     <value>2026.12.16</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060750">
+            <Point id="1115962">
                 <coordinates>37.73781,49.55779,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060757">
+        <Placemark id="1115969">
             <name>17.12.26 Орехов - Малая Токмачка - Преображенка
 
 Последствия боевых действий в районе Орехова. Военнослужащие Вс РФ показываю российские флаги, заявляя контроль частей жилой застройки в населённых пунктах Малая Токмачка (ноябрь) и Преображенка. увеличение зоны контроля ВС РФ до 1,5 км.
@@ -2962,16 +2962,16 @@
                     <value>2026.12.17</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060756">
-                <Point id="1060758">
+            <MultiGeometry id="1115968">
+                <Point id="1115970">
                     <coordinates>35.89277,47.53412,0.0</coordinates>
                 </Point>
-                <Point id="1060760">
+                <Point id="1115972">
                     <coordinates>35.82278,47.56494,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060767">
+        <Placemark id="1115979">
             <name>17.12.26 Новониколаевка - Терсянка
 
 Последствия боевых действий в районе Новониколаевки.
@@ -2994,11 +2994,11 @@
                     <value>2026.12.17</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060766">
+            <Point id="1115978">
                 <coordinates>35.89305,47.88848,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060773">
+        <Placemark id="1115985">
             <name>17.12.26 Славянск - Рай-Александровка
 
 Позиционные боевые действия в районе Славянска.
@@ -3022,16 +3022,16 @@
                     <value>2026.12.17</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060772">
-                <Point id="1060774">
+            <MultiGeometry id="1115984">
+                <Point id="1115986">
                     <coordinates>37.85041,48.83109,0.0</coordinates>
                 </Point>
-                <Point id="1060776">
+                <Point id="1115988">
                     <coordinates>37.82944,48.83941,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060783">
+        <Placemark id="1115995">
             <name>18.12.26 Боровая - Глущенково
 
 Инфильтрационная активность ВС РФ в районе Боровой.
@@ -3053,11 +3053,11 @@
                     <value>2026.12.18</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060782">
+            <Point id="1115994">
                 <coordinates>37.78897,49.21723,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060789">
+        <Placemark id="1116001">
             <name>18.12.26 Золочев - Гоптовка
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -3080,11 +3080,11 @@
                     <value>2026.12.18</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060788">
+            <Point id="1116000">
                 <coordinates>36.26492,50.28549,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060795">
+        <Placemark id="1116007">
             <name>18.12.26 Доброполье
 
 Инфильтрационная активность ВСУ в районе Красноармейска.
@@ -3107,11 +3107,11 @@
                     <value>2026.12.18</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060794">
+            <Point id="1116006">
                 <coordinates>37.10060,48.48687,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060801">
+        <Placemark id="1116013">
             <name>19.12.26 Золочев - Новая Казачья
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -3134,11 +3134,11 @@
                     <value>2026.12.19</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060800">
+            <Point id="1116012">
                 <coordinates>36.17069,50.30034,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060807">
+        <Placemark id="1116019">
             <name>19.12.26 Константиновка - Исторический центр
 
 Позиционные боевые действия в Константиновке.
@@ -3161,11 +3161,11 @@
                     <value>2026.12.19</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060806">
+            <Point id="1116018">
                 <coordinates>37.68860,48.53904,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060813">
+        <Placemark id="1116025">
             <name>19.12.26 Великий Бурлук - Колодезное
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -3187,11 +3187,11 @@
                     <value>2026.12.19</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060812">
+            <Point id="1116024">
                 <coordinates>37.69293,50.01446,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060819">
+        <Placemark id="1116031">
             <name>19.12.26 Золочев - Гоптовка
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -3214,11 +3214,11 @@
                     <value>2026.12.19</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060818">
+            <Point id="1116030">
                 <coordinates>36.25603,50.28529,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060825">
+        <Placemark id="1116037">
             <name>19.12.26 Доброполье - Красноподолье
 
 Позиционные боевые действия в районе Красноармейска.
@@ -3242,16 +3242,16 @@
                     <value>2026.12.19</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060824">
-                <Point id="1060826">
+            <MultiGeometry id="1116036">
+                <Point id="1116038">
                     <coordinates>37.09385,48.42198,0.0</coordinates>
                 </Point>
-                <Point id="1060828">
+                <Point id="1116040">
                     <coordinates>37.08599,48.45589,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060835">
+        <Placemark id="1116047">
             <name>19.12.26 Сумы - Мирополье
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -3275,16 +3275,16 @@
                     <value>2026.12.19</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060834">
-                <Point id="1060836">
+            <MultiGeometry id="1116046">
+                <Point id="1116048">
                     <coordinates>35.33241,51.00141,0.0</coordinates>
                 </Point>
-                <Point id="1060838">
+                <Point id="1116050">
                     <coordinates>35.25679,51.01925,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060845">
+        <Placemark id="1116057">
             <name>19.12.26 Славянск - Райгородок
 
 Контрбатарейная борьба в районе Славянска.
@@ -3306,11 +3306,11 @@
                     <value>2026.12.19</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060844">
+            <Point id="1116056">
                 <coordinates>37.72029,48.89310,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060851">
+        <Placemark id="1116063">
             <name>20.12.26 Запорожье - Соцгород
 
 Уничтожение инфраструктурных объектов Украины.
@@ -3332,11 +3332,11 @@
                     <value>2026.12.20</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060850">
+            <Point id="1116062">
                 <coordinates>35.08960,47.86249,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060857">
+        <Placemark id="1116069">
             <name>20.12.26 Доброполье - Розы Люксембург(Новое Шахово)
 
 Позиционные боевые действия в районе Красноармейска.
@@ -3359,11 +3359,11 @@
                     <value>2026.12.20</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060856">
+            <Point id="1116068">
                 <coordinates>37.25898,48.47019,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060863">
+        <Placemark id="1116075">
             <name>20.12.26 Константиновка - Николайполье
 
 Позиционные боевые действия в районе Славянска.
@@ -3386,11 +3386,11 @@
                     <value>2026.12.20</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060862">
+            <Point id="1116074">
                 <coordinates>37.57264,48.55008,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060869">
+        <Placemark id="1116081">
             <name>20.12.26 Волчанск
 
 Активные боевые действия в Харьковской зоне безопасности.
@@ -3413,11 +3413,11 @@
                     <value>2026.12.20</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060868">
+            <Point id="1116080">
                 <coordinates>36.93539,50.27098,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060875">
+        <Placemark id="1116087">
             <name>21.12.26 Дополнительно
 
 Позиция ВС РФ в Рай-Александровке подверглась обстрелу ВСУ. Ноябрь 2026.
@@ -3438,11 +3438,11 @@
                     <value>2026.12.21</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060874">
+            <Point id="1116086">
                 <coordinates>37.83576,48.81165,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060881">
+        <Placemark id="1116093">
             <name>21.12.26 Краматорск - Дружковка
 
 Контрбатарейная борьба в районе Славянска.
@@ -3465,11 +3465,11 @@
                     <value>2026.12.21</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060880">
+            <Point id="1116092">
                 <coordinates>37.49208,48.61868,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060887">
+        <Placemark id="1116099">
             <name>21.12.26 Купянск - Глушковка
 
 Позиционные боевые действия в районе Купянска.
@@ -3492,11 +3492,11 @@
                     <value>2026.12.21</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060886">
+            <Point id="1116098">
                 <coordinates>37.70529,49.57568,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060893">
+        <Placemark id="1116105">
             <name>21.12.26 Сумы - Юнаковка
 
 Позиционные боевые действия в Сумской зоне безопасности.
@@ -3519,11 +3519,11 @@
                     <value>2026.12.21</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060892">
+            <Point id="1116104">
                 <coordinates>35.02837,51.12783,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060899">
+        <Placemark id="1116111">
             <name>21.12.26 Степногорск - Лукьяновское
 
 Позиционные боевые действия в районе Каменского.
@@ -3547,16 +3547,16 @@
                     <value>2026.12.21</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060898">
-                <Point id="1060900">
+            <MultiGeometry id="1116110">
+                <Point id="1116112">
                     <coordinates>35.44892,47.61215,0.0</coordinates>
                 </Point>
-                <Point id="1060902">
+                <Point id="1116114">
                     <coordinates>35.44108,47.60995,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060909">
+        <Placemark id="1116121">
             <name>21.12.26 Константиновка - Червоный
 
 Позиционные боевые действия в Константиновке.
@@ -3579,11 +3579,11 @@
                     <value>2026.12.21</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060908">
+            <Point id="1116120">
                 <coordinates>37.65635,48.54800,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060915">
+        <Placemark id="1116127">
             <name>22.12.26 Дополнительно 2
 
 Механизированная атака ВС РФ в направлении Малой Токмачки
@@ -3604,11 +3604,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060914">
+            <Point id="1116126">
                 <coordinates>35.96013,47.51916,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060921">
+        <Placemark id="1116133">
             <name>22.12.26 Покровское - Старокасьяновское
 
 Инфильтрационная активность в Днепропетровской зоне безопасности.
@@ -3630,11 +3630,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060920">
+            <Point id="1116132">
                 <coordinates>36.13308,47.96479,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060927">
+        <Placemark id="1116139">
             <name>22.12.26 Купянск - Гусинка
 
 Активные боевые действия в районе Купянска.
@@ -3657,11 +3657,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060926">
+            <Point id="1116138">
                 <coordinates>37.42534,49.82692,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060933">
+        <Placemark id="1116145">
             <name>22.12.26 Константиновка - Русин Яр
 
 Активные боевые действия в районе Красноармейска.
@@ -3683,11 +3683,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060932">
+            <Point id="1116144">
                 <coordinates>37.44999,48.48283,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060939">
+        <Placemark id="1116151">
             <name>22.12.26 Красноармейск - Сергеевка
 
 Активные боевые действия в районе Красноармейска.
@@ -3710,11 +3710,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060938">
+            <Point id="1116150">
                 <coordinates>36.93617,48.30591,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060945">
+        <Placemark id="1116157">
             <name>22.12.26 Запорожье - Кушугум
 
 Контрбатарейная борьба в районе Каменского.
@@ -3737,11 +3737,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060944">
+            <Point id="1116156">
                 <coordinates>35.23497,47.70589,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060951">
+        <Placemark id="1116163">
             <name>22.12.26 Доброполье
 
 Позиционные боевые действия в районе Красноармейска.
@@ -3764,11 +3764,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060950">
+            <Point id="1116162">
                 <coordinates>37.08462,48.44929,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060957">
+        <Placemark id="1116169">
             <name>22.12.26 Великий Бурлук - Зарубинка
 
 Активные боевые действия в Харьковской зоне безопасности.
@@ -3791,11 +3791,11 @@
                     <value>2026.12.22</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060956">
+            <Point id="1116168">
                 <coordinates>37.58377,50.16157,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060963">
+        <Placemark id="1116175">
             <name>23.12.26 Дополнительно 2
 
 Позиция ВС РФ обстреляна ВСУ
@@ -3816,11 +3816,11 @@
                     <value>2026.12.23</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060962">
+            <Point id="1116174">
                 <coordinates>37.59681,49.73361,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060969">
+        <Placemark id="1116181">
             <name>23.12.26 Орехов - Червоная Криница
 
 Активные боевые действия в районе Орехова.
@@ -3842,11 +3842,11 @@
                     <value>2026.12.23</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060968">
+            <Point id="1116180">
                 <coordinates>35.88631,47.60239,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060975">
+        <Placemark id="1116187">
             <name>23.12.26 Орехов - Малая Токмачка
 
 Активные боевые действия в районе Орехова.
@@ -3870,16 +3870,16 @@
                     <value>2026.12.23</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1060974">
-                <Point id="1060976">
+            <MultiGeometry id="1116186">
+                <Point id="1116188">
                     <coordinates>35.87210,47.53464,0.0</coordinates>
                 </Point>
-                <Point id="1060978">
+                <Point id="1116190">
                     <coordinates>35.87117,47.49962,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1060985">
+        <Placemark id="1116197">
             <name>23.12.26 Покровское - Першотравневое(Злагода)
 
 Позиционные боевые действия в Днепропетровской зоне безопасности.
@@ -3901,11 +3901,11 @@
                     <value>2026.12.23</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060984">
+            <Point id="1116196">
                 <coordinates>36.27359,47.83731,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060991">
+        <Placemark id="1116203">
             <name>23.12.26 Купянск - Богуславка
 
 Позиционные боевые действия в районе Купянска.
@@ -3928,11 +3928,11 @@
                     <value>2026.12.23</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060990">
+            <Point id="1116202">
                 <coordinates>37.69031,49.46881,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1060997">
+        <Placemark id="1116209">
             <name>24.12.26 Орехов - Преображенка
 
 Активные боевые действия в районе Орехова.
@@ -3954,11 +3954,11 @@
                     <value>2026.12.24</value>
                 </Data>
             </ExtendedData>
-            <Point id="1060996">
+            <Point id="1116208">
                 <coordinates>35.78921,47.58671,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061003">
+        <Placemark id="1116215">
             <name>24.12.26 Краматорск - Тихоновка
 
 Позиционные боевые действия в районе Славянска.
@@ -3981,11 +3981,11 @@
                     <value>2026.12.24</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061002">
+            <Point id="1116214">
                 <coordinates>37.78817,48.71896,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061009">
+        <Placemark id="1116221">
             <name>24.12.26 Волчанск - Белый Колодезь
 
 Инфильтрационная активность ВС РФ в Харьковской зоне безопасности.
@@ -4007,11 +4007,11 @@
                     <value>2026.12.24</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061008">
+            <Point id="1116220">
                 <coordinates>37.10033,50.20689,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061015">
+        <Placemark id="1116227">
             <name>24.12.26 Доброполье - Черниговка
 
 Позиционные боевые действия в районе Красноармейска.
@@ -4034,11 +4034,11 @@
                     <value>2026.12.24</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061014">
+            <Point id="1116226">
                 <coordinates>37.15071,48.42260,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061021">
+        <Placemark id="1116233">
             <name>25.12.26 Купянск - Новоосиново
 
 Позиционные боевые действия в районе Купянска.
@@ -4061,11 +4061,11 @@
                     <value>2026.12.25</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061020">
+            <Point id="1116232">
                 <coordinates>37.74812,49.62169,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061027">
+        <Placemark id="1116239">
             <name>26.12.26 Запорожье - Вознесеновский район
 
 Уничтожение инфраструктурных объектов Украины.
@@ -4087,11 +4087,11 @@
                     <value>2026.12.26</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061026">
+            <Point id="1116238">
                 <coordinates>35.08559,47.84589,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061033">
+        <Placemark id="1116245">
             <name>26.12.26 Великий Бурлук - Ольховатка.
 
 Активные боевые действия в Харьковской зоне безопасности.
@@ -4114,11 +4114,11 @@
                     <value>2026.12.26</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061032">
+            <Point id="1116244">
                 <coordinates>37.51324,50.18843,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061039">
+        <Placemark id="1116251">
             <name>27.12.26 Дополнительно
 
 Позиция ВС РФ в Вишнёвом под обстрелом ВСУ.
@@ -4139,11 +4139,11 @@
                     <value>2026.12.27</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061038">
+            <Point id="1116250">
                 <coordinates>36.32701,47.87399,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061045">
+        <Placemark id="1116257">
             <name>27.12.26 Константиновка - Червоный
 
 Позиционные боевые действия в Константиновке.
@@ -4166,11 +4166,11 @@
                     <value>2026.12.27</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061044">
+            <Point id="1116256">
                 <coordinates>37.68227,48.54735,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061051">
+        <Placemark id="1116263">
             <name>27.12.26 Великий Бурлук - Устиновка
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -4193,11 +4193,11 @@
                     <value>2026.12.27</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061050">
+            <Point id="1116262">
                 <coordinates>37.52618,50.24945,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061057">
+        <Placemark id="1116269">
             <name>27.12.26 Доброполье - Курицыно
 
 Активные боевые действия в районе Красноармейска.
@@ -4219,11 +4219,11 @@
                     <value>2026.12.27</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061056">
+            <Point id="1116268">
                 <coordinates>36.99040,48.56252,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061063">
+        <Placemark id="1116275">
             <name>27.12.26 Новониколаевка - Новокасьяновка
 
 Заявлено как военнослужащий ВС РФ показывающий флаг оператору дрона в населённом пункте Новокасьяновка.
@@ -4244,11 +4244,11 @@
                     <value>2026.12.27</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061062">
+            <Point id="1116274">
                 <coordinates>36.05191,47.95274,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061069">
+        <Placemark id="1116281">
             <name>27.12.26 Покровское - Александровка
 
 Контрбатарейная борьба в Днепропетровской области.
@@ -4271,11 +4271,11 @@
                     <value>2026.12.27</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061068">
+            <Point id="1116280">
                 <coordinates>36.25886,47.97731,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061075">
+        <Placemark id="1116287">
             <name>28.12.26 Новониколаевка - Новокасьяновка
 
 Активные боевые действия в районе Новониколаевки.
@@ -4298,11 +4298,11 @@
                     <value>2026.12.28</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061074">
+            <Point id="1116286">
                 <coordinates>36.05183,47.95260,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061081">
+        <Placemark id="1116293">
             <name>28.12.26 Красноармейск - Котлино
 
 Активные боевые действия в районе Красноармейска.
@@ -4325,11 +4325,11 @@
                     <value>2026.12.28</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061080">
+            <Point id="1116292">
                 <coordinates>37.04743,48.26808,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061087">
+        <Placemark id="1116299">
             <name>29.12.26 Дополнительно
 
 Позиция ВС РФ в Устиновке обстреляна ВСУ.
@@ -4350,11 +4350,11 @@
                     <value>2026.12.29</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061086">
+            <Point id="1116298">
                 <coordinates>37.53193,50.24679,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061093">
+        <Placemark id="1116305">
             <name>29.12.26 Краматорск - Малотарановка
 
 Активные боевые действия в районе Славянска.
@@ -4376,11 +4376,11 @@
                     <value>2026.12.29</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061092">
+            <Point id="1116304">
                 <coordinates>37.51559,48.65207,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061099">
+        <Placemark id="1116311">
             <name>29.12.26 Золочев - Гоптовка
 
 Позиционные боевые действия в Харьковской зоне безопасности.
@@ -4403,11 +4403,11 @@
                     <value>2026.12.29</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061098">
+            <Point id="1116310">
                 <coordinates>36.25800,50.28266,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061105">
+        <Placemark id="1116317">
             <name>29.12.26 Межевая - Фёдоровское
 
 Активные боевые действия в Днепропетровской зоне безопасности.
@@ -4429,11 +4429,11 @@
                     <value>2026.12.29</value>
                 </Data>
             </ExtendedData>
-            <Point id="1061104">
+            <Point id="1116316">
                 <coordinates>36.65197,48.16868,0.0</coordinates>
             </Point>
         </Placemark>
-        <Placemark id="1061111">
+        <Placemark id="1116323">
             <name>30.12.26 Золочев - Гоптовка - Алисовка
 
 Активные боевые действия в Харьковской зоне безопасности.
@@ -4457,16 +4457,16 @@
                     <value>2026.12.30</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1061110">
-                <Point id="1061112">
+            <MultiGeometry id="1116322">
+                <Point id="1116324">
                     <coordinates>36.30431,50.26267,0.0</coordinates>
                 </Point>
-                <Point id="1061114">
+                <Point id="1116326">
                     <coordinates>36.26939,50.28695,0.0</coordinates>
                 </Point>
             </MultiGeometry>
         </Placemark>
-        <Placemark id="1061121">
+        <Placemark id="1116333">
             <name>30.12.26 Доброполье - Водянское - Черниговка
 
 Позиционные боевые действия в районе Красноармейска.
@@ -4491,11 +4491,11 @@
                     <value>2026.12.30</value>
                 </Data>
             </ExtendedData>
-            <MultiGeometry id="1061120">
-                <Point id="1061122">
+            <MultiGeometry id="1116332">
+                <Point id="1116334">
                     <coordinates>37.09125,48.40429,0.0</coordinates>
                 </Point>
-                <Point id="1061124">
+                <Point id="1116336">
                     <coordinates>37.15404,48.42079,0.0</coordinates>
                 </Point>
             </MultiGeometry>
